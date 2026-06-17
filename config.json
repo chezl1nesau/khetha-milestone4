@@ -1,0 +1,16 @@
+{
+  "target_col": "is_fraud",
+  "leakage_cols": [
+    "claim_id",
+    "policyholder_id",
+    "vehicle_id",
+    "settlement_date",
+    "payout_amount",
+    "claim_status"
+  ],
+  "key_features": [
+    "province",
+    "age",
+    "vehicle_value"
+  ]
+}

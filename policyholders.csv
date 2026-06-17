@@ -1,0 +1,1001 @@
+policyholder_id,age,income,province,policy_type
+PH_0001,56,37934,KwaZulu-Natal,Silver
+PH_0002,69,35386,Gauteng,Gold
+PH_0003,46,73886,KwaZulu-Natal,Bronze
+PH_0004,32,87745,Free State,Silver
+PH_0005,60,95251,Gauteng,Bronze
+PH_0006,25,106456,KwaZulu-Natal,Gold
+PH_0007,38,65413,KwaZulu-Natal,Silver
+PH_0008,56,68800,Western Cape,Gold
+PH_0009,75,109239,Gauteng,Bronze
+PH_0010,36,54318,Gauteng,Bronze
+PH_0011,40,82173,Eastern Cape,Bronze
+PH_0012,28,82390,Free State,Bronze
+PH_0013,28,64329,KwaZulu-Natal,Bronze
+PH_0014,41,55088,Western Cape,Bronze
+PH_0015,70,115196,KwaZulu-Natal,Bronze
+PH_0016,53,51811,Western Cape,Bronze
+PH_0017,57,67479,Western Cape,Silver
+PH_0018,41,97392,Gauteng,Bronze
+PH_0019,20,99369,Eastern Cape,Bronze
+PH_0020,39,31963,Western Cape,Bronze
+PH_0021,70,67123,Eastern Cape,Bronze
+PH_0022,19,114468,Gauteng,Gold
+PH_0023,41,104705,Gauteng,Bronze
+PH_0024,61,85477,Gauteng,Silver
+PH_0025,47,26388,Western Cape,Gold
+PH_0026,55,17569,Free State,Silver
+PH_0027,19,81836,Gauteng,Silver
+PH_0028,38,116573,Eastern Cape,Silver
+PH_0029,50,48586,Western Cape,Gold
+PH_0030,29,24015,Eastern Cape,Silver
+PH_0031,75,57002,Gauteng,Silver
+PH_0032,39,18254,Eastern Cape,Silver
+PH_0033,61,29144,KwaZulu-Natal,Silver
+PH_0034,42,36214,Gauteng,Silver
+PH_0035,66,117654,Gauteng,Bronze
+PH_0036,44,92719,Eastern Cape,Bronze
+PH_0037,59,83774,Free State,Bronze
+PH_0038,45,18090,Gauteng,Bronze
+PH_0039,33,23637,KwaZulu-Natal,Bronze
+PH_0040,32,34415,Eastern Cape,Bronze
+PH_0041,64,36071,Eastern Cape,Silver
+PH_0042,68,70243,Free State,Bronze
+PH_0043,61,53240,KwaZulu-Natal,Silver
+PH_0044,72,95807,Western Cape,Bronze
+PH_0045,69,113570,Gauteng,Bronze
+PH_0046,74,45434,Gauteng,Silver
+PH_0047,20,81724,KwaZulu-Natal,Silver
+PH_0048,54,87697,KwaZulu-Natal,Bronze
+PH_0049,68,40732,Gauteng,Gold
+PH_0050,24,23314,Eastern Cape,Gold
+PH_0051,38,35954,KwaZulu-Natal,Bronze
+PH_0052,26,69108,Western Cape,Bronze
+PH_0053,56,99044,Western Cape,Gold
+PH_0054,35,99505,Western Cape,Silver
+PH_0055,21,115081,Gauteng,Silver
+PH_0056,42,48668,Gauteng,Silver
+PH_0057,31,35061,Gauteng,Bronze
+PH_0058,67,91252,Gauteng,Bronze
+PH_0059,75,51749,Western Cape,Bronze
+PH_0060,26,116680,Western Cape,Silver
+PH_0061,43,28907,Gauteng,Silver
+PH_0062,70,30777,KwaZulu-Natal,Silver
+PH_0063,19,105229,Gauteng,Bronze
+PH_0064,37,63745,Eastern Cape,Bronze
+PH_0065,45,103865,Free State,Bronze
+PH_0066,64,93818,Gauteng,Silver
+PH_0067,24,35624,Western Cape,Silver
+PH_0068,61,35321,Gauteng,Bronze
+PH_0069,25,22488,Western Cape,Gold
+PH_0070,64,34574,KwaZulu-Natal,Bronze
+PH_0071,52,17240,Gauteng,Gold
+PH_0072,31,55221,Western Cape,Bronze
+PH_0073,34,22478,Gauteng,Silver
+PH_0074,53,67645,Gauteng,Bronze
+PH_0075,67,31262,KwaZulu-Natal,Gold
+PH_0076,57,64796,Gauteng,Bronze
+PH_0077,21,16432,Western Cape,Bronze
+PH_0078,19,107257,Western Cape,Bronze
+PH_0079,23,76291,Free State,Bronze
+PH_0080,71,91104,Gauteng,Bronze
+PH_0081,59,71399,Western Cape,Gold
+PH_0082,21,91714,KwaZulu-Natal,Bronze
+PH_0083,71,62428,Western Cape,Silver
+PH_0084,46,99731,Free State,Silver
+PH_0085,35,12302,KwaZulu-Natal,Silver
+PH_0086,43,94558,KwaZulu-Natal,Bronze
+PH_0087,61,12055,KwaZulu-Natal,Bronze
+PH_0088,51,20717,Free State,Silver
+PH_0089,27,40699,Eastern Cape,Gold
+PH_0090,53,85686,KwaZulu-Natal,Bronze
+PH_0091,31,79661,KwaZulu-Natal,Bronze
+PH_0092,48,56247,Gauteng,Bronze
+PH_0093,65,28748,Gauteng,Gold
+PH_0094,32,117113,Western Cape,Bronze
+PH_0095,25,16621,Gauteng,Bronze
+PH_0096,31,27034,Western Cape,Gold
+PH_0097,40,17126,Gauteng,Bronze
+PH_0098,74,17122,Gauteng,Bronze
+PH_0099,57,30030,KwaZulu-Natal,Silver
+PH_0100,38,94838,Free State,Gold
+PH_0101,33,96717,Gauteng,Bronze
+PH_0102,62,67658,Western Cape,Bronze
+PH_0103,35,50638,Eastern Cape,Bronze
+PH_0104,64,79067,Gauteng,Bronze
+PH_0105,70,118476,Eastern Cape,Silver
+PH_0106,41,117977,Western Cape,Bronze
+PH_0107,43,100869,Gauteng,Bronze
+PH_0108,42,117186,Free State,Bronze
+PH_0109,62,46674,Gauteng,Silver
+PH_0110,58,47854,KwaZulu-Natal,Silver
+PH_0111,46,58271,Eastern Cape,Gold
+PH_0112,32,85688,Gauteng,Bronze
+PH_0113,62,50518,KwaZulu-Natal,Silver
+PH_0114,18,22267,Free State,Silver
+PH_0115,42,102825,Gauteng,Bronze
+PH_0116,24,13062,Eastern Cape,Bronze
+PH_0117,26,62448,Western Cape,Bronze
+PH_0118,41,107462,KwaZulu-Natal,Bronze
+PH_0119,18,18229,KwaZulu-Natal,Bronze
+PH_0120,61,68793,Gauteng,Bronze
+PH_0121,25,59915,Free State,Bronze
+PH_0122,41,16632,Free State,Silver
+PH_0123,28,116592,KwaZulu-Natal,Bronze
+PH_0124,68,15596,KwaZulu-Natal,Silver
+PH_0125,34,18168,KwaZulu-Natal,Silver
+PH_0126,25,19561,Western Cape,Gold
+PH_0127,52,85794,KwaZulu-Natal,Silver
+PH_0128,52,94152,Western Cape,Bronze
+PH_0129,50,38734,Western Cape,Silver
+PH_0130,22,18371,KwaZulu-Natal,Bronze
+PH_0131,59,38069,Western Cape,Bronze
+PH_0132,56,91905,Gauteng,Gold
+PH_0133,75,24910,Gauteng,Bronze
+PH_0134,58,85479,Western Cape,Bronze
+PH_0135,45,89735,KwaZulu-Natal,Silver
+PH_0136,24,93264,Western Cape,Gold
+PH_0137,26,35275,KwaZulu-Natal,Silver
+PH_0138,25,84274,Western Cape,Bronze
+PH_0139,29,93449,KwaZulu-Natal,Silver
+PH_0140,51,112776,Gauteng,Bronze
+PH_0141,50,72004,Western Cape,Silver
+PH_0142,65,74981,KwaZulu-Natal,Gold
+PH_0143,72,96659,Eastern Cape,Silver
+PH_0144,40,66553,Western Cape,Gold
+PH_0145,41,60447,Gauteng,Bronze
+PH_0146,54,46529,Gauteng,Silver
+PH_0147,52,87703,Gauteng,Silver
+PH_0148,61,88090,KwaZulu-Natal,Bronze
+PH_0149,57,29260,Gauteng,Gold
+PH_0150,39,15812,Western Cape,Bronze
+PH_0151,44,40024,Western Cape,Silver
+PH_0152,52,70656,Gauteng,Silver
+PH_0153,18,39285,Western Cape,Silver
+PH_0154,52,104436,Gauteng,Bronze
+PH_0155,54,13605,Western Cape,Silver
+PH_0156,64,83158,Gauteng,Silver
+PH_0157,31,84303,Eastern Cape,Gold
+PH_0158,20,39139,Gauteng,Bronze
+PH_0159,18,89149,Free State,Bronze
+PH_0160,22,68138,Western Cape,Silver
+PH_0161,43,88125,Eastern Cape,Bronze
+PH_0162,72,25918,KwaZulu-Natal,Silver
+PH_0163,31,97655,KwaZulu-Natal,Silver
+PH_0164,56,39446,KwaZulu-Natal,Gold
+PH_0165,44,25046,Western Cape,Silver
+PH_0166,26,36818,Western Cape,Silver
+PH_0167,32,112894,Western Cape,Bronze
+PH_0168,32,16324,Western Cape,Bronze
+PH_0169,43,88323,Gauteng,Bronze
+PH_0170,59,21111,Western Cape,Bronze
+PH_0171,30,50110,KwaZulu-Natal,Silver
+PH_0172,68,28389,Western Cape,Silver
+PH_0173,49,53427,KwaZulu-Natal,Silver
+PH_0174,56,91579,KwaZulu-Natal,Silver
+PH_0175,66,40746,Free State,Gold
+PH_0176,69,99886,Gauteng,Silver
+PH_0177,49,119141,Western Cape,Silver
+PH_0178,21,12117,Western Cape,Silver
+PH_0179,47,96471,Western Cape,Bronze
+PH_0180,54,25234,Eastern Cape,Bronze
+PH_0181,40,115864,Gauteng,Bronze
+PH_0182,56,65441,KwaZulu-Natal,Gold
+PH_0183,62,12846,Western Cape,Silver
+PH_0184,32,22954,KwaZulu-Natal,Bronze
+PH_0185,60,91239,KwaZulu-Natal,Bronze
+PH_0186,46,58514,Western Cape,Silver
+PH_0187,53,100236,Western Cape,Bronze
+PH_0188,30,109579,Western Cape,Bronze
+PH_0189,49,18469,Gauteng,Gold
+PH_0190,24,42105,Western Cape,Bronze
+PH_0191,68,54101,Gauteng,Bronze
+PH_0192,39,76323,Western Cape,Silver
+PH_0193,45,103922,Western Cape,Gold
+PH_0194,19,70067,Western Cape,Silver
+PH_0195,59,61376,KwaZulu-Natal,Bronze
+PH_0196,62,57587,Gauteng,Bronze
+PH_0197,74,48976,KwaZulu-Natal,Bronze
+PH_0198,70,116587,Gauteng,Silver
+PH_0199,23,79584,Western Cape,Silver
+PH_0200,45,116537,Eastern Cape,Bronze
+PH_0201,45,90477,Gauteng,Gold
+PH_0202,61,54533,Western Cape,Bronze
+PH_0203,61,13828,Western Cape,Bronze
+PH_0204,37,13917,Western Cape,Bronze
+PH_0205,47,32618,Gauteng,Bronze
+PH_0206,28,44254,Gauteng,Silver
+PH_0207,75,117292,Eastern Cape,Silver
+PH_0208,72,59362,Western Cape,Bronze
+PH_0209,45,32128,Gauteng,Silver
+PH_0210,42,71383,Western Cape,Bronze
+PH_0211,56,77545,KwaZulu-Natal,Silver
+PH_0212,50,94180,Gauteng,Gold
+PH_0213,18,99958,Western Cape,Bronze
+PH_0214,74,21865,Western Cape,Silver
+PH_0215,44,14219,Free State,Bronze
+PH_0216,74,51809,Gauteng,Bronze
+PH_0217,69,17287,Western Cape,Bronze
+PH_0218,30,46387,Western Cape,Silver
+PH_0219,58,20512,KwaZulu-Natal,Silver
+PH_0220,20,13342,Western Cape,Bronze
+PH_0221,56,75076,Western Cape,Silver
+PH_0222,23,31216,KwaZulu-Natal,Silver
+PH_0223,25,105070,KwaZulu-Natal,Silver
+PH_0224,44,91767,Western Cape,Silver
+PH_0225,26,109829,Eastern Cape,Silver
+PH_0226,54,38614,Western Cape,Bronze
+PH_0227,50,48258,Western Cape,Bronze
+PH_0228,68,105789,Gauteng,Gold
+PH_0229,59,54078,Free State,Bronze
+PH_0230,61,118288,Gauteng,Gold
+PH_0231,41,95524,Gauteng,Silver
+PH_0232,32,108573,Gauteng,Bronze
+PH_0233,71,24219,KwaZulu-Natal,Bronze
+PH_0234,49,12235,Gauteng,Bronze
+PH_0235,49,54929,Gauteng,Gold
+PH_0236,41,79444,Gauteng,Bronze
+PH_0237,58,20567,Gauteng,Bronze
+PH_0238,69,113834,Western Cape,Bronze
+PH_0239,66,82792,KwaZulu-Natal,Bronze
+PH_0240,66,77441,Western Cape,Bronze
+PH_0241,75,96555,Western Cape,Bronze
+PH_0242,69,85698,KwaZulu-Natal,Silver
+PH_0243,29,17415,Gauteng,Bronze
+PH_0244,56,48159,Gauteng,Bronze
+PH_0245,19,55925,Free State,Bronze
+PH_0246,20,17951,Western Cape,Bronze
+PH_0247,66,99388,Gauteng,Gold
+PH_0248,54,20007,Western Cape,Silver
+PH_0249,66,53832,Gauteng,Bronze
+PH_0250,73,70596,Western Cape,Silver
+PH_0251,34,42523,Gauteng,Bronze
+PH_0252,66,100861,Gauteng,Bronze
+PH_0253,19,98740,Gauteng,Gold
+PH_0254,19,27524,Free State,Silver
+PH_0255,45,31282,KwaZulu-Natal,Gold
+PH_0256,71,35930,Gauteng,Bronze
+PH_0257,40,12077,Gauteng,Silver
+PH_0258,54,117881,KwaZulu-Natal,Bronze
+PH_0259,49,32611,Gauteng,Bronze
+PH_0260,50,28984,Gauteng,Silver
+PH_0261,18,26060,Free State,Bronze
+PH_0262,36,94985,Gauteng,Silver
+PH_0263,19,96056,KwaZulu-Natal,Silver
+PH_0264,70,55303,Free State,Bronze
+PH_0265,61,71207,Western Cape,Silver
+PH_0266,43,87046,Gauteng,Silver
+PH_0267,49,41287,Gauteng,Bronze
+PH_0268,23,105709,Eastern Cape,Silver
+PH_0269,49,51711,Eastern Cape,Silver
+PH_0270,72,23954,KwaZulu-Natal,Bronze
+PH_0271,21,85340,Gauteng,Silver
+PH_0272,72,84101,KwaZulu-Natal,Gold
+PH_0273,28,83520,Eastern Cape,Bronze
+PH_0274,73,99062,KwaZulu-Natal,Silver
+PH_0275,34,114974,Free State,Bronze
+PH_0276,55,30574,Eastern Cape,Silver
+PH_0277,41,21184,KwaZulu-Natal,Silver
+PH_0278,22,31096,Western Cape,Bronze
+PH_0279,69,79728,Gauteng,Bronze
+PH_0280,51,46016,Gauteng,Silver
+PH_0281,23,23246,KwaZulu-Natal,Bronze
+PH_0282,39,57558,Gauteng,Silver
+PH_0283,28,30381,Eastern Cape,Bronze
+PH_0284,65,48455,Free State,Gold
+PH_0285,33,104263,KwaZulu-Natal,Silver
+PH_0286,50,16018,Gauteng,Gold
+PH_0287,26,23302,Gauteng,Bronze
+PH_0288,23,79506,Gauteng,Silver
+PH_0289,33,53157,KwaZulu-Natal,Silver
+PH_0290,46,66917,KwaZulu-Natal,Bronze
+PH_0291,20,104738,Free State,Bronze
+PH_0292,37,108646,Western Cape,Bronze
+PH_0293,53,95122,Eastern Cape,Silver
+PH_0294,36,36519,Eastern Cape,Silver
+PH_0295,43,108809,Gauteng,Bronze
+PH_0296,20,99487,Eastern Cape,Silver
+PH_0297,36,68819,Western Cape,Bronze
+PH_0298,37,92910,Gauteng,Bronze
+PH_0299,49,83324,KwaZulu-Natal,Gold
+PH_0300,24,17408,Gauteng,Gold
+PH_0301,69,71379,KwaZulu-Natal,Silver
+PH_0302,58,37053,KwaZulu-Natal,Bronze
+PH_0303,50,21446,Western Cape,Silver
+PH_0304,57,12922,Western Cape,Bronze
+PH_0305,56,110723,Western Cape,Bronze
+PH_0306,35,63356,Western Cape,Bronze
+PH_0307,57,22789,Western Cape,Silver
+PH_0308,18,109720,Western Cape,Silver
+PH_0309,28,78656,Gauteng,Bronze
+PH_0310,45,56028,Western Cape,Silver
+PH_0311,74,76484,Gauteng,Gold
+PH_0312,42,44154,KwaZulu-Natal,Bronze
+PH_0313,67,94870,KwaZulu-Natal,Silver
+PH_0314,40,14336,Western Cape,Gold
+PH_0315,48,115677,Western Cape,Bronze
+PH_0316,47,79779,Free State,Bronze
+PH_0317,59,31029,Eastern Cape,Silver
+PH_0318,52,71201,Eastern Cape,Silver
+PH_0319,24,44265,Eastern Cape,Silver
+PH_0320,33,114916,Gauteng,Bronze
+PH_0321,43,55872,Gauteng,Gold
+PH_0322,65,58197,Western Cape,Bronze
+PH_0323,74,67180,Gauteng,Bronze
+PH_0324,69,35710,Western Cape,Silver
+PH_0325,66,41486,Western Cape,Bronze
+PH_0326,19,83907,Western Cape,Bronze
+PH_0327,18,83895,KwaZulu-Natal,Bronze
+PH_0328,65,76435,KwaZulu-Natal,Bronze
+PH_0329,29,52631,Western Cape,Bronze
+PH_0330,22,113532,Eastern Cape,Gold
+PH_0331,54,32103,Western Cape,Bronze
+PH_0332,49,76772,Eastern Cape,Silver
+PH_0333,72,26382,Gauteng,Silver
+PH_0334,26,96291,Free State,Gold
+PH_0335,58,113195,KwaZulu-Natal,Bronze
+PH_0336,52,15756,Western Cape,Gold
+PH_0337,36,32609,Gauteng,Silver
+PH_0338,65,28478,Western Cape,Silver
+PH_0339,33,112978,Gauteng,Silver
+PH_0340,20,51666,Gauteng,Silver
+PH_0341,37,87683,KwaZulu-Natal,Bronze
+PH_0342,41,111097,Western Cape,Silver
+PH_0343,71,112420,KwaZulu-Natal,Silver
+PH_0344,73,83315,Free State,Silver
+PH_0345,50,89834,Western Cape,Gold
+PH_0346,41,26153,Western Cape,Bronze
+PH_0347,69,88325,Gauteng,Gold
+PH_0348,28,24999,KwaZulu-Natal,Bronze
+PH_0349,66,67318,Western Cape,Bronze
+PH_0350,25,12814,Free State,Bronze
+PH_0351,53,88077,Eastern Cape,Bronze
+PH_0352,55,102474,Western Cape,Silver
+PH_0353,57,14443,Gauteng,Bronze
+PH_0354,37,87993,Eastern Cape,Bronze
+PH_0355,52,87916,KwaZulu-Natal,Gold
+PH_0356,65,85319,Gauteng,Silver
+PH_0357,42,29368,Gauteng,Silver
+PH_0358,52,27328,KwaZulu-Natal,Gold
+PH_0359,42,68942,Gauteng,Silver
+PH_0360,46,103751,Eastern Cape,Bronze
+PH_0361,35,111131,Western Cape,Bronze
+PH_0362,63,39306,Gauteng,Silver
+PH_0363,35,97451,Eastern Cape,Bronze
+PH_0364,19,51915,Western Cape,Silver
+PH_0365,71,49219,Western Cape,Bronze
+PH_0366,52,92879,Gauteng,Bronze
+PH_0367,33,76644,Gauteng,Silver
+PH_0368,58,72279,KwaZulu-Natal,Silver
+PH_0369,53,65028,Western Cape,Silver
+PH_0370,50,116263,Western Cape,Silver
+PH_0371,21,12126,KwaZulu-Natal,Bronze
+PH_0372,50,64329,KwaZulu-Natal,Bronze
+PH_0373,31,39632,Gauteng,Gold
+PH_0374,38,119099,Western Cape,Silver
+PH_0375,65,77310,Eastern Cape,Bronze
+PH_0376,37,67176,KwaZulu-Natal,Silver
+PH_0377,73,98066,Western Cape,Bronze
+PH_0378,25,117500,Gauteng,Bronze
+PH_0379,24,56327,Gauteng,Bronze
+PH_0380,20,80904,KwaZulu-Natal,Silver
+PH_0381,34,15797,Eastern Cape,Silver
+PH_0382,50,59882,KwaZulu-Natal,Bronze
+PH_0383,65,25718,Eastern Cape,Gold
+PH_0384,29,46560,KwaZulu-Natal,Bronze
+PH_0385,68,88589,Gauteng,Bronze
+PH_0386,39,34116,Western Cape,Bronze
+PH_0387,72,48244,Gauteng,Bronze
+PH_0388,39,113721,Gauteng,Bronze
+PH_0389,63,13645,Eastern Cape,Silver
+PH_0390,47,59523,Western Cape,Silver
+PH_0391,55,31256,Western Cape,Silver
+PH_0392,55,113376,Gauteng,Bronze
+PH_0393,62,112158,Gauteng,Bronze
+PH_0394,68,65173,Gauteng,Bronze
+PH_0395,71,49430,Gauteng,Bronze
+PH_0396,25,51282,KwaZulu-Natal,Silver
+PH_0397,44,75374,Gauteng,Bronze
+PH_0398,44,80244,KwaZulu-Natal,Silver
+PH_0399,51,23694,Gauteng,Gold
+PH_0400,38,68264,Gauteng,Bronze
+PH_0401,47,87060,Gauteng,Silver
+PH_0402,50,109416,Western Cape,Silver
+PH_0403,45,69545,KwaZulu-Natal,Silver
+PH_0404,64,51224,Western Cape,Silver
+PH_0405,50,114516,Western Cape,Bronze
+PH_0406,22,109945,KwaZulu-Natal,Bronze
+PH_0407,65,25224,Gauteng,Bronze
+PH_0408,36,52738,Gauteng,Bronze
+PH_0409,21,37150,Eastern Cape,Silver
+PH_0410,52,75731,KwaZulu-Natal,Bronze
+PH_0411,66,61688,Gauteng,Gold
+PH_0412,34,111929,Eastern Cape,Silver
+PH_0413,61,85509,KwaZulu-Natal,Bronze
+PH_0414,45,20577,Gauteng,Bronze
+PH_0415,47,20070,KwaZulu-Natal,Gold
+PH_0416,46,20666,Western Cape,Silver
+PH_0417,63,69761,Western Cape,Silver
+PH_0418,70,48368,Western Cape,Bronze
+PH_0419,23,18783,Gauteng,Bronze
+PH_0420,52,53914,KwaZulu-Natal,Bronze
+PH_0421,58,82507,Western Cape,Bronze
+PH_0422,54,91026,Eastern Cape,Silver
+PH_0423,41,79526,KwaZulu-Natal,Silver
+PH_0424,46,82835,Gauteng,Silver
+PH_0425,66,57765,KwaZulu-Natal,Gold
+PH_0426,63,31956,Gauteng,Silver
+PH_0427,70,99895,Western Cape,Bronze
+PH_0428,48,58240,KwaZulu-Natal,Bronze
+PH_0429,52,49148,Gauteng,Gold
+PH_0430,50,106270,Western Cape,Bronze
+PH_0431,69,16757,Gauteng,Gold
+PH_0432,38,31097,Gauteng,Silver
+PH_0433,49,22395,Western Cape,Bronze
+PH_0434,40,28241,Western Cape,Silver
+PH_0435,50,115892,Free State,Gold
+PH_0436,20,39696,Western Cape,Silver
+PH_0437,35,82480,Gauteng,Gold
+PH_0438,42,58163,Western Cape,Gold
+PH_0439,59,31816,Gauteng,Bronze
+PH_0440,48,61840,Free State,Bronze
+PH_0441,71,114547,KwaZulu-Natal,Gold
+PH_0442,75,64853,KwaZulu-Natal,Silver
+PH_0443,20,36917,Gauteng,Bronze
+PH_0444,57,108731,Western Cape,Bronze
+PH_0445,63,33566,Western Cape,Silver
+PH_0446,41,87452,Eastern Cape,Gold
+PH_0447,67,74823,Gauteng,Silver
+PH_0448,49,32806,Gauteng,Silver
+PH_0449,64,87520,Free State,Bronze
+PH_0450,39,13759,Western Cape,Bronze
+PH_0451,40,53949,Western Cape,Gold
+PH_0452,19,104374,Gauteng,Bronze
+PH_0453,44,14482,Free State,Bronze
+PH_0454,59,36442,Gauteng,Bronze
+PH_0455,19,45719,KwaZulu-Natal,Silver
+PH_0456,43,70066,KwaZulu-Natal,Gold
+PH_0457,34,105501,Gauteng,Bronze
+PH_0458,57,14079,KwaZulu-Natal,Bronze
+PH_0459,50,14717,Gauteng,Silver
+PH_0460,26,71676,Gauteng,Gold
+PH_0461,60,39952,KwaZulu-Natal,Bronze
+PH_0462,71,98444,Eastern Cape,Bronze
+PH_0463,65,54460,KwaZulu-Natal,Bronze
+PH_0464,56,102397,Western Cape,Gold
+PH_0465,46,84847,Gauteng,Bronze
+PH_0466,59,105607,Gauteng,Bronze
+PH_0467,72,101106,Gauteng,Silver
+PH_0468,43,30449,Gauteng,Silver
+PH_0469,52,45536,Gauteng,Bronze
+PH_0470,67,76077,Western Cape,Gold
+PH_0471,42,50258,Gauteng,Bronze
+PH_0472,41,60302,Gauteng,Silver
+PH_0473,30,40865,Western Cape,Bronze
+PH_0474,75,18645,Eastern Cape,Silver
+PH_0475,24,50000,Gauteng,Bronze
+PH_0476,74,38737,Free State,Gold
+PH_0477,53,23485,Eastern Cape,Silver
+PH_0478,62,50565,Gauteng,Silver
+PH_0479,37,37522,KwaZulu-Natal,Silver
+PH_0480,18,77155,Western Cape,Silver
+PH_0481,25,67168,Western Cape,Bronze
+PH_0482,63,64487,Western Cape,Bronze
+PH_0483,33,24342,Western Cape,Gold
+PH_0484,31,52806,Western Cape,Bronze
+PH_0485,29,60770,Western Cape,Silver
+PH_0486,68,90623,KwaZulu-Natal,Gold
+PH_0487,40,115177,KwaZulu-Natal,Bronze
+PH_0488,32,111785,Western Cape,Silver
+PH_0489,45,87629,KwaZulu-Natal,Bronze
+PH_0490,51,64603,Gauteng,Silver
+PH_0491,19,93974,Gauteng,Bronze
+PH_0492,49,117947,Eastern Cape,Bronze
+PH_0493,40,38399,Gauteng,Silver
+PH_0494,39,97382,Gauteng,Silver
+PH_0495,68,93244,Gauteng,Silver
+PH_0496,42,88534,Gauteng,Silver
+PH_0497,75,67106,Free State,Bronze
+PH_0498,39,42678,Western Cape,Silver
+PH_0499,75,88218,Free State,Bronze
+PH_0500,75,75230,Western Cape,Gold
+PH_0501,39,86055,Western Cape,Silver
+PH_0502,66,68373,Gauteng,Silver
+PH_0503,69,43480,KwaZulu-Natal,Gold
+PH_0504,59,97230,Gauteng,Bronze
+PH_0505,23,80836,Eastern Cape,Silver
+PH_0506,32,84258,Eastern Cape,Bronze
+PH_0507,71,51986,Gauteng,Gold
+PH_0508,60,36160,Free State,Bronze
+PH_0509,54,97595,Eastern Cape,Silver
+PH_0510,50,113358,KwaZulu-Natal,Gold
+PH_0511,25,91111,Gauteng,Bronze
+PH_0512,70,76929,Western Cape,Bronze
+PH_0513,61,85506,Western Cape,Silver
+PH_0514,61,46911,Gauteng,Bronze
+PH_0515,22,99127,Gauteng,Bronze
+PH_0516,56,43821,KwaZulu-Natal,Bronze
+PH_0517,21,87039,Gauteng,Bronze
+PH_0518,23,72535,Western Cape,Gold
+PH_0519,62,96458,Free State,Silver
+PH_0520,49,24175,Eastern Cape,Bronze
+PH_0521,69,66771,Gauteng,Bronze
+PH_0522,47,118660,Eastern Cape,Bronze
+PH_0523,64,98925,Gauteng,Bronze
+PH_0524,52,78358,Gauteng,Bronze
+PH_0525,72,29327,KwaZulu-Natal,Bronze
+PH_0526,57,59057,Western Cape,Bronze
+PH_0527,69,18150,Western Cape,Silver
+PH_0528,33,16425,Western Cape,Bronze
+PH_0529,30,28032,Gauteng,Silver
+PH_0530,67,14198,Gauteng,Silver
+PH_0531,59,72500,Western Cape,Silver
+PH_0532,47,65394,KwaZulu-Natal,Silver
+PH_0533,36,32079,KwaZulu-Natal,Silver
+PH_0534,34,48220,Gauteng,Gold
+PH_0535,73,53874,Western Cape,Silver
+PH_0536,36,25859,Gauteng,Silver
+PH_0537,45,62460,Gauteng,Silver
+PH_0538,75,43419,KwaZulu-Natal,Silver
+PH_0539,72,20705,Gauteng,Bronze
+PH_0540,43,54880,Gauteng,Bronze
+PH_0541,54,35236,KwaZulu-Natal,Bronze
+PH_0542,43,99955,KwaZulu-Natal,Gold
+PH_0543,70,97514,KwaZulu-Natal,Silver
+PH_0544,40,115145,Gauteng,Gold
+PH_0545,26,27358,Gauteng,Silver
+PH_0546,29,111713,Gauteng,Bronze
+PH_0547,70,106914,Gauteng,Bronze
+PH_0548,18,114870,KwaZulu-Natal,Silver
+PH_0549,75,88918,Eastern Cape,Silver
+PH_0550,75,26596,KwaZulu-Natal,Gold
+PH_0551,18,45572,KwaZulu-Natal,Bronze
+PH_0552,64,90757,Western Cape,Silver
+PH_0553,51,13279,KwaZulu-Natal,Silver
+PH_0554,49,75197,Western Cape,Silver
+PH_0555,71,74516,Western Cape,Silver
+PH_0556,65,19083,Western Cape,Silver
+PH_0557,42,29771,Gauteng,Bronze
+PH_0558,57,41975,Western Cape,Silver
+PH_0559,62,57648,Free State,Silver
+PH_0560,70,60285,Gauteng,Gold
+PH_0561,18,31063,Gauteng,Silver
+PH_0562,33,79642,Western Cape,Bronze
+PH_0563,56,102093,KwaZulu-Natal,Bronze
+PH_0564,22,98143,Western Cape,Gold
+PH_0565,39,49599,KwaZulu-Natal,Silver
+PH_0566,46,63920,Gauteng,Gold
+PH_0567,72,40529,KwaZulu-Natal,Bronze
+PH_0568,20,47954,Gauteng,Silver
+PH_0569,29,39856,Eastern Cape,Silver
+PH_0570,43,14573,KwaZulu-Natal,Gold
+PH_0571,33,90344,Gauteng,Bronze
+PH_0572,68,47367,Gauteng,Silver
+PH_0573,54,114337,Gauteng,Silver
+PH_0574,39,118732,Western Cape,Bronze
+PH_0575,74,111608,Gauteng,Silver
+PH_0576,46,72774,KwaZulu-Natal,Silver
+PH_0577,31,35752,Western Cape,Gold
+PH_0578,45,67029,Gauteng,Bronze
+PH_0579,22,29685,Gauteng,Bronze
+PH_0580,64,63693,Gauteng,Bronze
+PH_0581,66,67961,Eastern Cape,Bronze
+PH_0582,47,118937,Gauteng,Bronze
+PH_0583,63,88908,KwaZulu-Natal,Silver
+PH_0584,69,86532,Eastern Cape,Bronze
+PH_0585,22,93994,KwaZulu-Natal,Gold
+PH_0586,29,68133,Eastern Cape,Gold
+PH_0587,33,109425,Western Cape,Silver
+PH_0588,43,73268,Free State,Gold
+PH_0589,43,104201,Gauteng,Silver
+PH_0590,65,50243,Gauteng,Silver
+PH_0591,38,69384,KwaZulu-Natal,Bronze
+PH_0592,56,43653,Free State,Bronze
+PH_0593,53,38657,Eastern Cape,Silver
+PH_0594,50,51952,Gauteng,Gold
+PH_0595,47,34180,Gauteng,Bronze
+PH_0596,54,109432,Free State,Gold
+PH_0597,40,90411,Gauteng,Silver
+PH_0598,75,13622,KwaZulu-Natal,Bronze
+PH_0599,27,60756,Eastern Cape,Gold
+PH_0600,71,52809,Western Cape,Silver
+PH_0601,22,28725,Western Cape,Bronze
+PH_0602,53,73396,Western Cape,Silver
+PH_0603,51,63226,Gauteng,Bronze
+PH_0604,69,118296,Eastern Cape,Silver
+PH_0605,48,93182,Western Cape,Bronze
+PH_0606,27,94565,Eastern Cape,Bronze
+PH_0607,75,41402,Gauteng,Gold
+PH_0608,36,16263,Free State,Silver
+PH_0609,75,108523,Western Cape,Bronze
+PH_0610,49,58828,Gauteng,Bronze
+PH_0611,18,59924,Gauteng,Gold
+PH_0612,73,86182,KwaZulu-Natal,Bronze
+PH_0613,22,105065,KwaZulu-Natal,Bronze
+PH_0614,62,71052,Eastern Cape,Bronze
+PH_0615,21,23664,Gauteng,Bronze
+PH_0616,33,47737,Gauteng,Silver
+PH_0617,41,113332,Western Cape,Silver
+PH_0618,33,101563,Western Cape,Bronze
+PH_0619,72,41373,Western Cape,Silver
+PH_0620,19,48397,Free State,Bronze
+PH_0621,66,98145,Free State,Gold
+PH_0622,45,113371,Free State,Gold
+PH_0623,49,50709,KwaZulu-Natal,Bronze
+PH_0624,44,73120,Western Cape,Gold
+PH_0625,37,31250,Western Cape,Silver
+PH_0626,41,33172,Western Cape,Bronze
+PH_0627,29,23555,Eastern Cape,Bronze
+PH_0628,67,99410,Gauteng,Bronze
+PH_0629,52,90617,Western Cape,Silver
+PH_0630,50,65276,Gauteng,Gold
+PH_0631,50,69492,Western Cape,Silver
+PH_0632,68,65002,Eastern Cape,Gold
+PH_0633,60,101599,KwaZulu-Natal,Silver
+PH_0634,54,84355,Gauteng,Silver
+PH_0635,29,103248,Free State,Silver
+PH_0636,20,36762,KwaZulu-Natal,Bronze
+PH_0637,18,23046,Gauteng,Silver
+PH_0638,50,108999,Gauteng,Silver
+PH_0639,57,40769,Gauteng,Bronze
+PH_0640,27,65302,Gauteng,Silver
+PH_0641,60,35150,Free State,Bronze
+PH_0642,61,80247,Western Cape,Silver
+PH_0643,46,16853,Eastern Cape,Silver
+PH_0644,30,106613,Gauteng,Bronze
+PH_0645,29,101399,Gauteng,Bronze
+PH_0646,48,33792,Western Cape,Bronze
+PH_0647,63,71129,Gauteng,Gold
+PH_0648,19,118019,Western Cape,Bronze
+PH_0649,68,86478,Free State,Gold
+PH_0650,67,79298,Western Cape,Bronze
+PH_0651,52,43987,KwaZulu-Natal,Gold
+PH_0652,40,27850,Gauteng,Gold
+PH_0653,34,24112,Gauteng,Bronze
+PH_0654,43,36058,Gauteng,Silver
+PH_0655,25,57420,Western Cape,Bronze
+PH_0656,46,50890,Gauteng,Silver
+PH_0657,43,78017,Western Cape,Bronze
+PH_0658,27,59304,Western Cape,Bronze
+PH_0659,43,44921,Western Cape,Bronze
+PH_0660,51,117921,Gauteng,Bronze
+PH_0661,68,13524,Gauteng,Bronze
+PH_0662,58,112424,Free State,Silver
+PH_0663,24,27048,KwaZulu-Natal,Gold
+PH_0664,21,47111,Western Cape,Bronze
+PH_0665,75,49904,Gauteng,Silver
+PH_0666,70,66912,Free State,Bronze
+PH_0667,67,46008,KwaZulu-Natal,Silver
+PH_0668,62,12060,Gauteng,Gold
+PH_0669,28,86666,Eastern Cape,Gold
+PH_0670,46,95559,Gauteng,Gold
+PH_0671,73,67337,Western Cape,Bronze
+PH_0672,53,25350,KwaZulu-Natal,Silver
+PH_0673,42,36354,Gauteng,Silver
+PH_0674,38,57186,Free State,Bronze
+PH_0675,74,40145,KwaZulu-Natal,Gold
+PH_0676,53,46020,Western Cape,Bronze
+PH_0677,27,98123,Gauteng,Silver
+PH_0678,54,118667,Gauteng,Bronze
+PH_0679,26,87186,Gauteng,Bronze
+PH_0680,41,97469,KwaZulu-Natal,Silver
+PH_0681,52,32581,Gauteng,Silver
+PH_0682,66,100929,Western Cape,Bronze
+PH_0683,52,35051,KwaZulu-Natal,Bronze
+PH_0684,65,63474,Gauteng,Silver
+PH_0685,53,103748,KwaZulu-Natal,Bronze
+PH_0686,35,81626,Gauteng,Bronze
+PH_0687,66,18960,Free State,Gold
+PH_0688,56,47772,Western Cape,Silver
+PH_0689,49,33520,Gauteng,Bronze
+PH_0690,41,61481,Gauteng,Silver
+PH_0691,40,48408,Western Cape,Silver
+PH_0692,49,106006,KwaZulu-Natal,Gold
+PH_0693,54,69134,KwaZulu-Natal,Silver
+PH_0694,29,32491,KwaZulu-Natal,Bronze
+PH_0695,66,13341,Gauteng,Bronze
+PH_0696,72,56623,Gauteng,Bronze
+PH_0697,30,102327,Gauteng,Silver
+PH_0698,40,12338,Western Cape,Bronze
+PH_0699,42,83431,Eastern Cape,Silver
+PH_0700,52,24254,Western Cape,Bronze
+PH_0701,58,63860,Gauteng,Bronze
+PH_0702,47,23344,Western Cape,Gold
+PH_0703,34,13750,Eastern Cape,Bronze
+PH_0704,66,66756,KwaZulu-Natal,Bronze
+PH_0705,37,79957,Eastern Cape,Silver
+PH_0706,65,117423,Gauteng,Bronze
+PH_0707,42,70053,Gauteng,Silver
+PH_0708,39,82855,Eastern Cape,Silver
+PH_0709,30,27896,KwaZulu-Natal,Bronze
+PH_0710,36,67761,Gauteng,Silver
+PH_0711,66,74552,KwaZulu-Natal,Silver
+PH_0712,53,89454,Eastern Cape,Bronze
+PH_0713,29,102600,KwaZulu-Natal,Bronze
+PH_0714,58,39935,KwaZulu-Natal,Bronze
+PH_0715,36,49641,Western Cape,Gold
+PH_0716,29,41711,Western Cape,Bronze
+PH_0717,26,82342,Western Cape,Silver
+PH_0718,24,118896,Eastern Cape,Silver
+PH_0719,45,24182,Eastern Cape,Silver
+PH_0720,31,99833,Eastern Cape,Bronze
+PH_0721,48,68276,Gauteng,Bronze
+PH_0722,69,31541,KwaZulu-Natal,Silver
+PH_0723,36,106457,KwaZulu-Natal,Bronze
+PH_0724,75,94310,KwaZulu-Natal,Bronze
+PH_0725,64,56813,KwaZulu-Natal,Bronze
+PH_0726,33,49198,Eastern Cape,Bronze
+PH_0727,70,20820,Western Cape,Gold
+PH_0728,22,36070,Western Cape,Bronze
+PH_0729,52,81768,Gauteng,Bronze
+PH_0730,29,23122,Western Cape,Bronze
+PH_0731,42,92559,KwaZulu-Natal,Silver
+PH_0732,69,85543,KwaZulu-Natal,Silver
+PH_0733,38,95441,Gauteng,Bronze
+PH_0734,53,53786,Gauteng,Silver
+PH_0735,70,106934,KwaZulu-Natal,Silver
+PH_0736,40,111804,Gauteng,Gold
+PH_0737,33,18737,Gauteng,Silver
+PH_0738,74,48062,Gauteng,Bronze
+PH_0739,56,66237,Gauteng,Bronze
+PH_0740,62,63571,Gauteng,Bronze
+PH_0741,70,37510,Western Cape,Bronze
+PH_0742,59,31426,Western Cape,Gold
+PH_0743,75,49265,Eastern Cape,Bronze
+PH_0744,56,29850,Western Cape,Bronze
+PH_0745,31,78150,KwaZulu-Natal,Silver
+PH_0746,48,99312,Gauteng,Silver
+PH_0747,75,101613,Gauteng,Bronze
+PH_0748,22,86910,KwaZulu-Natal,Bronze
+PH_0749,52,64375,Gauteng,Bronze
+PH_0750,40,47435,Western Cape,Silver
+PH_0751,46,108443,Western Cape,Bronze
+PH_0752,60,69132,KwaZulu-Natal,Bronze
+PH_0753,28,90945,Gauteng,Silver
+PH_0754,35,94050,Gauteng,Bronze
+PH_0755,64,107402,KwaZulu-Natal,Silver
+PH_0756,29,14983,Gauteng,Bronze
+PH_0757,26,109241,KwaZulu-Natal,Bronze
+PH_0758,27,32662,KwaZulu-Natal,Gold
+PH_0759,75,35510,Free State,Silver
+PH_0760,61,90187,Gauteng,Bronze
+PH_0761,34,52998,Eastern Cape,Silver
+PH_0762,55,68846,Western Cape,Silver
+PH_0763,24,106071,Western Cape,Silver
+PH_0764,63,18640,Gauteng,Bronze
+PH_0765,30,56547,KwaZulu-Natal,Gold
+PH_0766,57,66620,Gauteng,Bronze
+PH_0767,59,27317,Western Cape,Bronze
+PH_0768,26,19564,Gauteng,Bronze
+PH_0769,67,39345,Eastern Cape,Bronze
+PH_0770,44,106223,KwaZulu-Natal,Silver
+PH_0771,75,91273,KwaZulu-Natal,Bronze
+PH_0772,19,86859,Gauteng,Bronze
+PH_0773,22,92765,Gauteng,Gold
+PH_0774,46,86038,KwaZulu-Natal,Bronze
+PH_0775,54,64393,Western Cape,Bronze
+PH_0776,55,78081,Gauteng,Bronze
+PH_0777,36,114650,KwaZulu-Natal,Bronze
+PH_0778,25,41430,Free State,Bronze
+PH_0779,65,87532,KwaZulu-Natal,Silver
+PH_0780,62,39788,KwaZulu-Natal,Bronze
+PH_0781,18,107505,Free State,Bronze
+PH_0782,39,60543,Gauteng,Silver
+PH_0783,69,25919,Western Cape,Silver
+PH_0784,34,81346,Free State,Bronze
+PH_0785,24,108122,Gauteng,Silver
+PH_0786,42,51974,KwaZulu-Natal,Bronze
+PH_0787,62,119309,Western Cape,Bronze
+PH_0788,21,28371,Western Cape,Silver
+PH_0789,53,57084,KwaZulu-Natal,Bronze
+PH_0790,23,41629,Free State,Gold
+PH_0791,48,63184,KwaZulu-Natal,Bronze
+PH_0792,36,73916,Gauteng,Silver
+PH_0793,61,85972,Eastern Cape,Bronze
+PH_0794,71,74187,Gauteng,Silver
+PH_0795,56,24984,Western Cape,Silver
+PH_0796,44,45039,Western Cape,Silver
+PH_0797,27,97431,Western Cape,Bronze
+PH_0798,43,95691,Western Cape,Silver
+PH_0799,36,70606,Free State,Silver
+PH_0800,56,22616,KwaZulu-Natal,Silver
+PH_0801,20,114665,KwaZulu-Natal,Silver
+PH_0802,62,117373,Gauteng,Silver
+PH_0803,30,62072,Eastern Cape,Bronze
+PH_0804,67,36574,Eastern Cape,Bronze
+PH_0805,45,15430,KwaZulu-Natal,Bronze
+PH_0806,75,24676,Gauteng,Bronze
+PH_0807,37,22816,Gauteng,Gold
+PH_0808,45,44733,Gauteng,Silver
+PH_0809,25,97680,Gauteng,Gold
+PH_0810,58,14050,Western Cape,Bronze
+PH_0811,56,45933,Free State,Gold
+PH_0812,18,36951,Western Cape,Silver
+PH_0813,20,44413,Gauteng,Silver
+PH_0814,30,46801,Gauteng,Silver
+PH_0815,45,67619,Gauteng,Bronze
+PH_0816,74,44913,Gauteng,Silver
+PH_0817,66,52600,Gauteng,Silver
+PH_0818,42,69775,Gauteng,Bronze
+PH_0819,73,102816,KwaZulu-Natal,Bronze
+PH_0820,50,102093,Free State,Gold
+PH_0821,55,47400,Western Cape,Gold
+PH_0822,70,16494,Western Cape,Gold
+PH_0823,23,92688,Eastern Cape,Silver
+PH_0824,75,101431,Gauteng,Bronze
+PH_0825,61,86691,Gauteng,Bronze
+PH_0826,62,109419,Eastern Cape,Bronze
+PH_0827,49,55001,Gauteng,Bronze
+PH_0828,62,79364,KwaZulu-Natal,Bronze
+PH_0829,64,57028,Western Cape,Bronze
+PH_0830,38,119434,Gauteng,Bronze
+PH_0831,33,109659,Gauteng,Gold
+PH_0832,71,49573,KwaZulu-Natal,Bronze
+PH_0833,38,12806,Gauteng,Gold
+PH_0834,28,68638,Gauteng,Silver
+PH_0835,54,118506,KwaZulu-Natal,Bronze
+PH_0836,53,41757,Western Cape,Bronze
+PH_0837,52,46636,Gauteng,Bronze
+PH_0838,36,92097,Eastern Cape,Bronze
+PH_0839,37,60280,Western Cape,Silver
+PH_0840,74,36262,Eastern Cape,Bronze
+PH_0841,35,92435,KwaZulu-Natal,Bronze
+PH_0842,64,74211,KwaZulu-Natal,Bronze
+PH_0843,58,66842,Western Cape,Gold
+PH_0844,66,68979,Free State,Silver
+PH_0845,31,93470,Gauteng,Silver
+PH_0846,32,50197,KwaZulu-Natal,Bronze
+PH_0847,48,53844,Gauteng,Silver
+PH_0848,18,76754,Gauteng,Silver
+PH_0849,70,113868,Gauteng,Silver
+PH_0850,71,46157,Free State,Gold
+PH_0851,71,89129,Free State,Bronze
+PH_0852,20,52042,Gauteng,Gold
+PH_0853,33,73665,Gauteng,Gold
+PH_0854,40,94856,KwaZulu-Natal,Bronze
+PH_0855,74,39376,Western Cape,Bronze
+PH_0856,28,67554,Gauteng,Gold
+PH_0857,29,26199,KwaZulu-Natal,Bronze
+PH_0858,27,93412,Western Cape,Silver
+PH_0859,49,62948,Free State,Gold
+PH_0860,33,85781,Gauteng,Silver
+PH_0861,25,84750,Western Cape,Bronze
+PH_0862,55,78262,Western Cape,Silver
+PH_0863,29,58600,KwaZulu-Natal,Bronze
+PH_0864,41,88898,Western Cape,Silver
+PH_0865,45,74483,KwaZulu-Natal,Bronze
+PH_0866,70,30297,Gauteng,Silver
+PH_0867,25,42448,Eastern Cape,Silver
+PH_0868,75,38172,Western Cape,Silver
+PH_0869,45,54874,Gauteng,Silver
+PH_0870,53,19657,KwaZulu-Natal,Silver
+PH_0871,43,96386,Gauteng,Silver
+PH_0872,25,37425,Gauteng,Bronze
+PH_0873,75,38685,Eastern Cape,Silver
+PH_0874,67,36578,Western Cape,Bronze
+PH_0875,45,40831,KwaZulu-Natal,Gold
+PH_0876,45,19906,Gauteng,Bronze
+PH_0877,54,73413,KwaZulu-Natal,Bronze
+PH_0878,58,66028,Gauteng,Silver
+PH_0879,53,19287,Western Cape,Bronze
+PH_0880,44,45660,Free State,Bronze
+PH_0881,71,87758,KwaZulu-Natal,Silver
+PH_0882,34,72504,Western Cape,Silver
+PH_0883,26,71720,Gauteng,Silver
+PH_0884,50,114979,Eastern Cape,Bronze
+PH_0885,70,46701,Western Cape,Silver
+PH_0886,37,95300,KwaZulu-Natal,Bronze
+PH_0887,30,29674,KwaZulu-Natal,Silver
+PH_0888,45,95560,Gauteng,Silver
+PH_0889,65,35874,Gauteng,Silver
+PH_0890,46,55642,KwaZulu-Natal,Bronze
+PH_0891,30,109820,Gauteng,Bronze
+PH_0892,63,77160,Gauteng,Bronze
+PH_0893,52,29602,Free State,Bronze
+PH_0894,23,115320,Western Cape,Bronze
+PH_0895,35,100801,KwaZulu-Natal,Silver
+PH_0896,68,37931,Western Cape,Bronze
+PH_0897,22,106377,Western Cape,Gold
+PH_0898,64,41192,Gauteng,Bronze
+PH_0899,42,58542,Gauteng,Silver
+PH_0900,19,54520,Gauteng,Silver
+PH_0901,27,76772,Western Cape,Bronze
+PH_0902,73,70762,KwaZulu-Natal,Bronze
+PH_0903,47,62106,Western Cape,Silver
+PH_0904,67,93121,Western Cape,Bronze
+PH_0905,62,37559,Western Cape,Gold
+PH_0906,22,117595,Gauteng,Silver
+PH_0907,72,45742,Western Cape,Gold
+PH_0908,73,81669,Gauteng,Bronze
+PH_0909,50,92199,Gauteng,Silver
+PH_0910,71,33754,Gauteng,Silver
+PH_0911,18,15972,Western Cape,Silver
+PH_0912,35,82831,KwaZulu-Natal,Bronze
+PH_0913,49,53873,Gauteng,Silver
+PH_0914,64,106661,Gauteng,Bronze
+PH_0915,66,118532,KwaZulu-Natal,Silver
+PH_0916,28,21903,Gauteng,Bronze
+PH_0917,38,15020,Eastern Cape,Gold
+PH_0918,43,53755,Western Cape,Bronze
+PH_0919,42,97956,Western Cape,Silver
+PH_0920,39,98988,Western Cape,Gold
+PH_0921,44,57648,Gauteng,Silver
+PH_0922,66,115537,KwaZulu-Natal,Silver
+PH_0923,30,21516,Western Cape,Bronze
+PH_0924,50,14396,Eastern Cape,Gold
+PH_0925,51,96082,Gauteng,Bronze
+PH_0926,58,31129,Western Cape,Silver
+PH_0927,52,13591,Western Cape,Silver
+PH_0928,18,23303,Gauteng,Silver
+PH_0929,38,42561,Western Cape,Bronze
+PH_0930,65,83719,KwaZulu-Natal,Silver
+PH_0931,72,104108,Eastern Cape,Silver
+PH_0932,23,111616,Gauteng,Bronze
+PH_0933,45,98231,KwaZulu-Natal,Gold
+PH_0934,34,19314,Free State,Bronze
+PH_0935,22,31623,Eastern Cape,Bronze
+PH_0936,48,79675,Gauteng,Bronze
+PH_0937,22,108826,KwaZulu-Natal,Bronze
+PH_0938,55,77082,Gauteng,Gold
+PH_0939,20,95624,Free State,Bronze
+PH_0940,70,117228,Western Cape,Bronze
+PH_0941,40,45130,Gauteng,Bronze
+PH_0942,54,63756,KwaZulu-Natal,Silver
+PH_0943,70,109624,Gauteng,Silver
+PH_0944,54,38292,Free State,Bronze
+PH_0945,27,98206,Free State,Bronze
+PH_0946,27,81274,KwaZulu-Natal,Gold
+PH_0947,36,14469,Gauteng,Bronze
+PH_0948,34,65947,KwaZulu-Natal,Bronze
+PH_0949,38,34534,Gauteng,Bronze
+PH_0950,31,75620,Gauteng,Silver
+PH_0951,26,60874,Eastern Cape,Bronze
+PH_0952,63,61708,Gauteng,Silver
+PH_0953,18,86553,Western Cape,Bronze
+PH_0954,68,80344,Free State,Gold
+PH_0955,62,61138,Gauteng,Bronze
+PH_0956,30,66302,Gauteng,Silver
+PH_0957,21,59638,Eastern Cape,Bronze
+PH_0958,18,90249,Gauteng,Bronze
+PH_0959,66,117865,KwaZulu-Natal,Silver
+PH_0960,57,14719,Free State,Bronze
+PH_0961,49,34890,Eastern Cape,Gold
+PH_0962,51,89236,KwaZulu-Natal,Gold
+PH_0963,45,48509,Gauteng,Gold
+PH_0964,48,54534,Gauteng,Bronze
+PH_0965,25,114302,Eastern Cape,Silver
+PH_0966,56,104241,Eastern Cape,Bronze
+PH_0967,43,30787,Western Cape,Gold
+PH_0968,75,60845,Gauteng,Silver
+PH_0969,51,69932,Gauteng,Silver
+PH_0970,71,104124,Gauteng,Bronze
+PH_0971,71,103659,KwaZulu-Natal,Silver
+PH_0972,20,45062,Western Cape,Bronze
+PH_0973,67,87713,Eastern Cape,Silver
+PH_0974,29,99263,KwaZulu-Natal,Bronze
+PH_0975,18,107756,Gauteng,Silver
+PH_0976,71,72461,KwaZulu-Natal,Silver
+PH_0977,61,87418,Western Cape,Silver
+PH_0978,22,78672,Western Cape,Bronze
+PH_0979,47,46832,KwaZulu-Natal,Silver
+PH_0980,47,43966,Eastern Cape,Bronze
+PH_0981,74,84545,Eastern Cape,Bronze
+PH_0982,34,24987,Gauteng,Bronze
+PH_0983,65,49311,Gauteng,Bronze
+PH_0984,64,43575,KwaZulu-Natal,Bronze
+PH_0985,40,75852,Gauteng,Silver
+PH_0986,32,13007,Gauteng,Bronze
+PH_0987,54,82981,Gauteng,Bronze
+PH_0988,38,88242,KwaZulu-Natal,Gold
+PH_0989,31,59517,Gauteng,Bronze
+PH_0990,19,41257,KwaZulu-Natal,Silver
+PH_0991,28,99272,Free State,Silver
+PH_0992,68,54207,Gauteng,Gold
+PH_0993,56,25281,Gauteng,Silver
+PH_0994,55,73246,Gauteng,Silver
+PH_0995,51,13435,Eastern Cape,Silver
+PH_0996,55,110875,Gauteng,Bronze
+PH_0997,67,112686,Western Cape,Silver
+PH_0998,51,103357,Gauteng,Bronze
+PH_0999,35,38660,KwaZulu-Natal,Gold
+PH_1000,47,17084,Western Cape,Bronze
