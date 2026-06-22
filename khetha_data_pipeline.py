@@ -160,16 +160,35 @@ def load_and_merge_datasets():
         fraud_labels = pd.read_csv("fraud_labels.csv")
         geo_risks = pd.read_csv("geographic_risks.csv")
         
-        # Merge hierarchy:
-        # Start with claims, merge policyholders on policyholder_id
-        df = pd.merge(claims, policyholders, on="policyholder_id", how="left")
-        # Merge vehicles on policyholder_id
-        df = pd.merge(df, vehicles, on="policyholder_id", how="left")
-        # Merge fraud labels on claim_id
-        df = pd.merge(df, fraud_labels, on="claim_id", how="left")
-        # Merge geographic risks on province
-        df = pd.merge(df, geo_risks, on="province", how="left")
-        
+        # 1. Merge policyholders and vehicles on policyholder_id if possible
+        if "policyholder_id" in policyholders.columns and "policyholder_id" in vehicles.columns:
+            ph_veh = pd.merge(policyholders, vehicles, on="policyholder_id", how="left")
+        else:
+            ph_veh = policyholders
+
+        # 2. Merge claims with policyholder/vehicle data
+        if "policyholder_id" in claims.columns and "policyholder_id" in ph_veh.columns:
+            df = pd.merge(claims, ph_veh, on="policyholder_id", how="left")
+        else:
+            df = claims.copy()
+            # If policyholder_id is not in claims, we can merge on province/postal_code
+            if "province" in claims.columns and "province" in ph_veh.columns:
+                ph_prov = ph_veh.groupby("province").mean(numeric_only=True).reset_index()
+                df = pd.merge(df, ph_prov, on="province", how="left")
+
+        # 3. Merge fraud labels on claim_id
+        if "claim_id" in df.columns and "claim_id" in fraud_labels.columns:
+            # Avoid duplicate target column names if claims already has it
+            labels_to_merge = fraud_labels
+            if "is_fraud" in df.columns and "is_fraud" in fraud_labels.columns:
+                labels_to_merge = fraud_labels.drop(columns=["is_fraud"])
+            df = pd.merge(df, labels_to_merge, on="claim_id", how="left")
+
+        # 4. Merge geographic risks on province/postal_code
+        if "province" in df.columns and "province" in geo_risks.columns:
+            geo_grouped = geo_risks.groupby("province").mean(numeric_only=True).reset_index()
+            df = pd.merge(df, geo_grouped, on="province", how="left")
+            
         return df
     except FileNotFoundError as e:
         print(f"Error loading datasets: {e}")
